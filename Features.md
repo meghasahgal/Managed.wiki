@@ -11,7 +11,7 @@ Reviews can be retrieved, created, edited and deleted for Property Managers by t
 A chat consists of messages exchanged between a user and the Property Manager.  A message can be viewed, created, edited and deleted by a user.
 
 ### Images (Partial)
-Images can be retrieved, added, edited and deleted for the user profile.  For Property Managers, images will consist of properties they are/have manage(d).
+Images can be retrieved, added, edited and deleted for the user profile.  For Property Managers, images will consist of properties they are managing/have managed.
 
 ### Leads (Partial)
 Paid Leads are based on chat initiations by the user looking for a Property Manager.  
