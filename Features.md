@@ -5,7 +5,7 @@ A user is defined as either a Property Manager or a person looking for a propert
 A user can view, create, edit and delete a profile his/her/their own profile.
 
 ### Reviews (Full)
-Reviews can be retrieved, created, edited and deleted for pProperty Managers by the person who has used their services.
+Reviews can be retrieved, created, edited and deleted for Property Managers by the person who has used their services.
 
 ### Chat (Partial)
 A chat consists of messages exchanged between a user and the Property Manager.  A message can be viewed, created, edited and deleted by a user.
