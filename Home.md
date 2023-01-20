@@ -1,1 +1,1 @@
-\
+Managed is a website that democratizes the property management industry -- it allows property managers to list their services and get their names out to potential property holders.
